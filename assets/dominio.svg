@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 292" role="img" aria-labelledby="title desc">
+  <title id="title">KilldEmon — Expansão de Domínio</title>
+  <desc id="desc">Anéis de energia violeta e ciano giram em torno de um núcleo escuro.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#080818"/>
+      <stop offset="1" stop-color="#180c2b"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#883deb" stop-opacity=".65"/>
+      <stop offset=".66" stop-color="#7234c8" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#7234c8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="energy">
+      <stop stop-color="#71e9fc"/>
+      <stop offset=".52" stop-color="#a981ff"/>
+      <stop offset="1" stop-color="#f387ee"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#b6a1f3" stroke-opacity=".08"/>
+    </pattern>
+    <clipPath id="frame"><rect width="900" height="292" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .orbit,.counter { transform-origin: 704px 146px; }
+    .orbit { animation: turn 16s linear infinite; }
+    .counter { animation: turn 23s linear infinite reverse; }
+    .pulse { animation: breathe 4.5s ease-in-out infinite alternate; }
+    @keyframes turn { to { transform: rotate(360deg); } }
+    @keyframes breathe { from { opacity: .45; } to { opacity: .95; } }
+    @media (prefers-reduced-motion: reduce) { .orbit,.counter,.pulse { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="292" fill="url(#base)"/>
+    <rect width="900" height="292" fill="url(#grid)"/>
+    <circle cx="704" cy="146" r="187" fill="url(#aura)" class="pulse"/>
+    <g fill="none" stroke="url(#energy)">
+      <circle cx="704" cy="146" r="115" opacity=".26"/>
+      <circle cx="704" cy="146" r="96" opacity=".48" stroke-dasharray="2 7"/>
+      <circle cx="704" cy="146" r="74" opacity=".35"/>
+      <g class="orbit" stroke-linecap="round">
+        <path d="M704 31a115 115 0 0 1 106 70M704 261a115 115 0 0 1-91-45" stroke-width="2.5"/>
+        <path d="M704 16v13m0 234v13M574 146h13m234 0h13" opacity=".8"/>
+        <circle cx="625" cy="62" r="4" fill="#93eeff"/>
+        <circle cx="773" cy="238" r="3" fill="#f1a4ff"/>
+      </g>
+      <g class="counter">
+        <path d="M704 60l86 86-86 86-86-86Z" opacity=".56"/>
+        <path d="M704 50a96 96 0 0 1 72 33M704 242a96 96 0 0 1-72-33" stroke-width="3"/>
+      </g>
+      <circle cx="704" cy="146" r="41" fill="#100a22" stroke-width="2"/>
+      <path d="M704 116q5 25 30 30-25 5-30 30-5-25-30-30 25-5 30-30Z" fill="url(#energy)" class="pulse"/>
+    </g>
+    <path d="M0 260h456l19-19h45M492 51h38l19-19h351" fill="none" stroke="#a887e9" opacity=".29"/>
+    <path d="M53 66h45" stroke="url(#energy)" stroke-width="3" stroke-linecap="round"/>
+    <text x="53" y="104" fill="#9deaff" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="3">EXPANSÃO DE DOMÍNIO</text>
+    <text x="48" y="177" fill="#faf4ff" font-family="system-ui,sans-serif" font-size="76" font-weight="800" letter-spacing="-3">KilldEmon</text>
+    <text x="54" y="217" fill="#d2b9f0" font-family="system-ui,sans-serif" font-size="19">Jogos 2D · Godot · Unity · JavaScript</text>
+  </g>
+  <rect x=".5" y=".5" width="899" height="291" rx="20" fill="none" stroke="#a988e4" stroke-opacity=".48"/>
+</svg>
