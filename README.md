@@ -6,6 +6,8 @@
 
 Por aqui você encontra meus jogos 2D, experimentos com Godot e Unity e projetos em JavaScript.
 
+**Tecnologias:** Godot · Unity · JavaScript · Python · MySQL
+
 ### Missões em destaque
 
 | Projeto | O que você encontra |

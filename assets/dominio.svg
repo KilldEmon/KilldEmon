@@ -55,7 +55,7 @@
     <path d="M53 66h45" stroke="url(#energy)" stroke-width="3" stroke-linecap="round"/>
     <text x="53" y="104" fill="#9deaff" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="3">EXPANSÃO DE DOMÍNIO</text>
     <text x="48" y="177" fill="#faf4ff" font-family="system-ui,sans-serif" font-size="76" font-weight="800" letter-spacing="-3">KilldEmon</text>
-    <text x="54" y="217" fill="#d2b9f0" font-family="system-ui,sans-serif" font-size="19">Jogos 2D · Godot · Unity · JavaScript</text>
+    <text x="54" y="217" fill="#d2b9f0" font-family="system-ui,sans-serif" font-size="19">Jogos 2D · Godot · Unity · JavaScript · Python · MySQL</text>
   </g>
   <rect x=".5" y=".5" width="899" height="291" rx="20" fill="none" stroke="#a988e4" stroke-opacity=".48"/>
 </svg>
